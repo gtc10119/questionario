@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz top</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <header>
+        Quiz Git
+    </header>
+    <main>
+        <script>
+            let n1 = Number(prompt('Quando o git foi criado?\n\n\n1)1990          2)2000\n3)2017          4)2005'));
+            let gabarito = 0;
+            document.write('<h1>"C" para correto e "E" para errado</h1></br>');
+            if(n1 == 4){
+                document.write('1:C</br>');
+                gabarito ++;
+            }
+            else{
+                document.write('1:E Resposta certa: 2005</br>');
+            }
+            n1 = Number(prompt('Quem foi o criador do git?\n\n\n1)Barack Obama          2)Anselmo Florentino\n3)Linus Torvalds          4)Bill Gates'));
+            if(n1 == 3){
+                document.write('2:C</br>');
+                gabarito ++;
+            }
+            else{
+                document.write('2:E Resposta certa: Linus Torvalds</br>');
+            }
+            n1 = confirm('Git e GitHub são as mesmas coisas?(comfirm para verdadeiro e cancel para falso)');
+            if(n1 == true){
+                document.write('3:E Resposta certa: Verdadeiro</br>');
+            }
+            else{
+                document.write('3:C</br>');
+                gabarito ++;
+            }
+            n1 = Number(prompt('O que é uma branch?\n\n\n1)Um backup do código          2)Uma versão mobile do sistema\n3)Uma ramificação          4)Um framework'));
+            if(n1 == 3){
+                document.write('4:C</br>');
+                gabarito ++;
+            }
+            else{
+                document.write('4:E Reaposta certa: Uma ramificação</br>');
+            }
+            n1 = Number(prompt('O que é o git?\n\n\n1)Um sistema de controle de versionamento          2)Uma plataforma de hospedagem de repositório\n3)Uma linguagem de programação          4)Um IDE'));
+            if(n1 == 1){
+                document.write('5:C</br>');
+                gabarito ++;
+            }
+            else{
+                document.write('5:E Resposta certa: Um sistema de controle de versionamento</br>');
+            }
+            n1 = Number(prompt('O que é o GitHub?\n\n\n1)Um sistema de controle de versionamento          2)Uma plataforma de hospedagem de repositório\n3)Uma linguagem de programação          4)Um IDE'));
+            if(n1 == 2){
+                document.write('6:C</br>');
+                gabarito ++;
+            }
+            else{
+                document.write('6:E Resposta certa: Uma plataforma de hospedagem de repositório</br>');
+            }
+            n1 = confirm('git add "nomedoarquivo". O uso do comando "add" está correto?');
+            if(n1 == true){
+                document.write('7:C</br>');
+                gabarito ++;
+            }
+            else{
+                document.write('7:E Resposta certa: Verdadeira</br>');
+            }
+            n1 = Number(prompt('Para que serve o comando commit?\n\n\n1)Para comentar o código          2)Para baixar o código\n3)Para salvar as alterações          4)Para exportar o código para putras linguagens'));
+            if(n1 == 3){
+                document.write('8:C</br>');
+                gabarito ++;
+            }
+            else{
+                document.write('8:E Resposta certa: Para salvar as alterações</br>');
+            }
+            n1 = Number(prompt('Para que serve o comando pull?\n\n\n1)Para excluir um arquivo          2)Para trazer um arquivo da nuvem\n3)Para enviar um arquivo para a nuvem          4)Para extrair o código'));
+            if(n1 == 2){
+                document.write('9:C</br>');
+                gabarito++
+            }
+            else{
+                document.write('9:E Resposta certa: Para trazer um arquivo da nuvem</br>');
+            }
+            n1 = Number(prompt('Para que serve o comando push?\n\n\n1)Para excluir um arquivo          2)Para trazer o arquivo da nuvem\n3)Para enviar um arquivo para nuvem          4)Para extrair o código'));
+            if(n1 == 3){
+                document.write('10:C</br>');
+                gabarito++
+            }
+            else{
+                document.write('10:E Resposta certa: Para enviar um arquivo para nuvem</br>');
+            }
+            document.write('<h2>Você acertou '+gabarito+'/10</h2>');
+        </script>
+    </main>
+</body>
+</html>
